@@ -1,4 +1,4 @@
-[<< Home](/Home)
+[<< Home](https://github.com/amplia-iiot/oda/wiki)
 
 |Date      |Version    |Notes|Patches|
 |----------|-----------|-----|-------|
