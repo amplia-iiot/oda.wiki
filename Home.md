@@ -1,3 +1,3 @@
 # Versions
 
-* [2023](/Versions)
+* [2023](Versions)
