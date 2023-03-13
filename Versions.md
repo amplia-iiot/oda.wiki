@@ -2,5 +2,5 @@
 
 |Date      |Version    |Notes|Patches|
 |----------|-----------|-----|-------|
-|10/3/2023 |[4.4.0](https://github.com/amplia-iiot/oda/-/tags/v4.4.0)     |     |       |
+|10/3/2023 |[4.4.0](https://github.com/amplia-iiot/oda/wiki/v4.4.0)     |     |       |
 
