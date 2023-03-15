@@ -35,5 +35,4 @@
 |09/05/2018 |[2.3.0](https://github.com/amplia-iiot/oda/wiki/v2.3.0)    |     |       |
 |08/05/2018 |[2.2.0](https://github.com/amplia-iiot/oda/wiki/v2.2.0)    |     |       |
 |29/01/2018 |[1.3.0](https://github.com/amplia-iiot/oda/wiki/v1.3.0)    |     |       |
-|29/01/2018 |[1.2.6](https://github.com/amplia-iiot/oda/wiki/v1.2.6)    |     |       |
 |02/01/2018 |[1.2.5](https://github.com/amplia-iiot/oda/wiki/v1.2.5)    |     |       |
