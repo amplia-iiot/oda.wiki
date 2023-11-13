@@ -11,3 +11,4 @@
 |09/06/2023 |[4.5.2](https://github.com/amplia-iiot/oda/wiki/v4.5.2)     |     |       |
 |24/07/2023 |[4.5.3](https://github.com/amplia-iiot/oda/wiki/v4.5.3)     |     |       |
 |22/08/2023 |[4.5.4](https://github.com/amplia-iiot/oda/wiki/v4.5.4)     |     |       |
+|13/11/2023 |[4.6.0](https://github.com/amplia-iiot/oda/wiki/v4.6.0)     |     |       |
