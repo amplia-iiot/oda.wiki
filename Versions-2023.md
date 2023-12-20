@@ -11,5 +11,6 @@
 |09/06/2023 |[4.5.2](https://github.com/amplia-iiot/oda/wiki/v4.5.2)     |     |       |
 |24/07/2023 |[4.5.3](https://github.com/amplia-iiot/oda/wiki/v4.5.3)     |     |       |
 |22/08/2023 |[4.5.4](https://github.com/amplia-iiot/oda/wiki/v4.5.4)     |     |       |
-|13/11/2023 |[4.6.0](https://github.com/amplia-iiot/oda/wiki/v4.6.0)     |  Added 'feed' field to data recollected  |       |
-|28/11/2023 |[4.7.0](https://github.com/amplia-iiot/oda/wiki/v4.7.0)     |  Added multilevel ODA support  |       |
+|13/11/2023 |[4.6.0](https://github.com/amplia-iiot/oda/wiki/v4.6.0)     | Added 'feed' field to data recollected  |       |
+|28/11/2023 |[4.7.0](https://github.com/amplia-iiot/oda/wiki/v4.7.0)     | Added multilevel ODA support  |       |
+|20/12/2023 |[4.7.1](https://github.com/amplia-iiot/oda/wiki/v4.7.1)     | IoT Events improvement & MQTT message size is configurable |       |
