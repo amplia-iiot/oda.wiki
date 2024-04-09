@@ -2,6 +2,7 @@
 
 |Date       |Version    |Notes|Patches|
 |---------- |-----------|-----|-------|
+|08/04/2024 |[4.7.7](https://github.com/amplia-iiot/oda/wiki/v4.7.7)     | Added configuration in MQTT connector to accept any certificate in ssl connections |       |
 |05/04/2024 |[4.7.6](https://github.com/amplia-iiot/oda/wiki/v4.7.6)     | Fixed path when collection data in multi-level scenarios |       |
 |03/04/2024 |[4.7.5](https://github.com/amplia-iiot/oda/wiki/v4.7.5)     | Added mechanism to let upper ODA know the existing ODAs below him in multi-level scenarios |       |
 |18/03/2024 |[4.7.3](https://github.com/amplia-iiot/oda/wiki/v4.7.3)     | Added functions in StateManager & IEC 104 Interrogation Command Fixed |       |
