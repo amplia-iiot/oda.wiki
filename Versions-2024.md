@@ -2,6 +2,7 @@
 
 |Date       |Version    |Notes|Patches|
 |---------- |-----------|-----|-------|
+|13/05/2024 |[4.8.0](https://github.com/amplia-iiot/oda/wiki/v4.8.0)     | Added Counter Manager bundle  |       |
 |11/04/2024 |[4.7.8](https://github.com/amplia-iiot/oda/wiki/v4.7.8)     | Improvement in MQTT logs when send fails |       |
 |08/04/2024 |[4.7.7](https://github.com/amplia-iiot/oda/wiki/v4.7.7)     | Added configuration in MQTT connector to accept any certificate in ssl connections |       |
 |05/04/2024 |[4.7.6](https://github.com/amplia-iiot/oda/wiki/v4.7.6)     | Fixed path when collection data in multi-level scenarios |       |
