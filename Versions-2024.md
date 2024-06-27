@@ -2,6 +2,7 @@
 
 |Date       |Version    |Notes|Patches|
 |---------- |-----------|-----|-------|
+|26/06/2024 |[4.8.2](https://github.com/amplia-iiot/oda/wiki/v4.8.2)     | Now we use asynchronous client in MQTT communications & a thread pool when a MQTT message arrived |       |
 |03/06/2024 |[4.8.1](https://github.com/amplia-iiot/oda/wiki/v4.8.1)     | Fixed MQTTDatastream start & improvement in sending operations in multi-level scenarios |       |
 |13/05/2024 |[4.8.0](https://github.com/amplia-iiot/oda/wiki/v4.8.0)     | Added Counter Manager bundle  |       |
 |11/04/2024 |[4.7.8](https://github.com/amplia-iiot/oda/wiki/v4.7.8)     | Improvement in MQTT logs when send fails |       |
