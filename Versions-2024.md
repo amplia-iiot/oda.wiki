@@ -2,7 +2,7 @@
 
 |Date       |Version    |Notes|Patches|
 |---------- |-----------|-----|-------|
-|11/09/2024 |[4.10.0](https://github.com/amplia-iiot/oda/wiki/v4.10.0)   | Now you can get various registers registers in the same petition |   
+|11/09/2024 |[4.10.0](https://github.com/amplia-iiot/oda/wiki/v4.10.0)   | Now you can get various Modbus registers in the same petition |   
 |18/07/2024 |[4.9.0](https://github.com/amplia-iiot/oda/wiki/v4.9.0)     | New bundle that allows to use a FTP client |     
 |26/06/2024 |[4.8.2](https://github.com/amplia-iiot/oda/wiki/v4.8.2)     | Now we use asynchronous client in MQTT communications & a thread pool when a MQTT message arrived |       |
 |03/06/2024 |[4.8.1](https://github.com/amplia-iiot/oda/wiki/v4.8.1)     | Fixed MQTTDatastream start & improvement in sending operations in multi-level scenarios |       |
