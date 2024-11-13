@@ -2,6 +2,7 @@
 
 |Date       |Version    |Notes|Patches|
 |---------- |-----------|-----|-------|
+|13/11/2024 |[4.11.0](https://github.com/amplia-iiot/oda/wiki/v4.11.0)   | Added new OPCUA bundle |
 |31/10/2024 |[4.10.1](https://github.com/amplia-iiot/oda/wiki/v4.10.1)   | In StateManagerInMemory old data will be deleted by arrive date instead of Collection date |
 |11/09/2024 |[4.10.0](https://github.com/amplia-iiot/oda/wiki/v4.10.0)   | Now you can get various Modbus registers in the same petition |   
 |18/07/2024 |[4.9.0](https://github.com/amplia-iiot/oda/wiki/v4.9.0)     | New bundle that allows to use a FTP client |     
