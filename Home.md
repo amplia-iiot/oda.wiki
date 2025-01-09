@@ -1,5 +1,6 @@
 # Versions
 
+* [2025](Versions-2025)
 * [2024](Versions-2024)
 * [2023](Versions-2023)
 * [2022](Versions-2022)
