@@ -2,6 +2,7 @@
 
 |Date       |Version    |Notes|Patches|
 |---------- |-----------|-----|-------|
+|06/05/2025 |[4.12.3](https://github.com/amplia-iiot/oda/wiki/v4.12.3)   | Added possibility to specify custom config for http client |
 |07/03/2025 |[4.12.2](https://github.com/amplia-iiot/oda/wiki/v4.12.2)   | Added counters for mqtt connectors and bug fixes |
 |10/02/2025 |[4.12.1](https://github.com/amplia-iiot/oda/wiki/v4.12.1)   | Change behaviour of deviceInfo bundle and bug fixes |
 |09/01/2025 |[4.12.0](https://github.com/amplia-iiot/oda/wiki/v4.12.0)   | Added new bundles for Zip Compression and modify FTP, DeviceInfo y HTTP bundles |
