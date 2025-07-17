@@ -2,6 +2,7 @@
 
 |Date       |Version    |Notes|Patches|
 |---------- |-----------|-----|-------|
+|17/07/2025 |[4.12.5](https://github.com/amplia-iiot/oda/wiki/v4.12.5)   | Discard IEC104 messages with bad quality bits |
 |29/05/2025 |[4.12.4](https://github.com/amplia-iiot/oda/wiki/v4.12.4)   | In Event 'at' can be null and improve the behaviour of Get operation |
 |06/05/2025 |[4.12.3](https://github.com/amplia-iiot/oda/wiki/v4.12.3)   | Added possibility to specify custom config for http client |
 |07/03/2025 |[4.12.2](https://github.com/amplia-iiot/oda/wiki/v4.12.2)   | Added counters for mqtt connectors and bug fixes |
