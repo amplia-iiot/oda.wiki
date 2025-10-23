@@ -2,6 +2,7 @@
 
 |Date       |Version    |Notes|Patches|
 |---------- |-----------|-----|-------|
+|23/10/2025 |[4.14.0](https://github.com/amplia-iiot/oda/wiki/v4.14.0)   | Added RebootEquipment bundle and improved UPDATE mechanism |
 |16/10/2025 |[4.13.0](https://github.com/amplia-iiot/oda/wiki/v4.13.0)   | Added SNMP bundles and improved mqtt reconnection mechanism |
 |01/09/2025 |[4.12.6](https://github.com/amplia-iiot/oda/wiki/v4.12.6)   | Added Modbus counters and fix device.clock getter |
 |17/07/2025 |[4.12.5](https://github.com/amplia-iiot/oda/wiki/v4.12.5)   | Discard IEC104 messages with bad quality bits |
